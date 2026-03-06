@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 400 400">
+  <!-- Fondo con forma decorativa -->
+  <circle cx="200" cy="200" r="180" fill="#FEF3C7" opacity="0.5"/>
+  <circle cx="200" cy="200" r="150" fill="#F8FAFC"/>
+  
+  <!-- Imagen de multímetro -->
+  <image href="https://png.pngtree.com/png-clipart/20240214/original/pngtree-isolated-digital-multimeter-multitester-photo-png-image_14307202.png" x="75" y="50" width="250" height="300" preserveAspectRatio="xMidYMid meet"/>
+</svg>

@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 400 400">
+  <!-- Fondo con forma decorativa -->
+  <circle cx="200" cy="200" r="180" fill="#FCE7F3" opacity="0.5"/>
+  <circle cx="200" cy="200" r="150" fill="#F8FAFC"/>
+  
+  <!-- Imagen de cargador de teléfono -->
+  <image href="https://png.pngtree.com/png-vector/20250619/ourmid/pngtree-a-3d-charger-with-cable-icon0n-realistic-png-image_16551830.png" x="75" y="50" width="250" height="300" preserveAspectRatio="xMidYMid meet"/>
+</svg>
